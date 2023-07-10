@@ -24,7 +24,7 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 ![Single Button Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/singleButtonDialog.png)
 ![Double Button Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/DoubleButtonDialog.png)
 ![Dialog With Icon](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/withIconDialog.png)
-![List Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/ListInDialog.pn)
+![List Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/ListInDialog.png)
 
 ### 2. Create Login And Registration Screens as per below screen Design.
 
