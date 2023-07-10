@@ -10,8 +10,8 @@ You can run dart program here: https://dartpad.dev/
 * Variables and Constants with various example practice.
 * Check all datatypes.
 * Conditionals Statements:
-1. If - Else
-2. Switch Case
+> If-Else
+> Switch Case
  1. If else, Switch case, For loops etc with example and practice.
 * Functions and its all types (With argument no returns, with argument with return, without argument no return, without argument without returns, optional parameter, named parameters, anonymous function, Fat arrow function).
 * Classes and object understanding, Inheritance, Method overloading-overriding, object creation, interface etc (all concept of OOP).
