@@ -1,3 +1,3 @@
 **Flutter development training course by Ubrain Studios Pvt. Ltd.** 
 <br>
-Designed by: Mohit Siddhpura
+Designed by: Mohit Siddhapura
