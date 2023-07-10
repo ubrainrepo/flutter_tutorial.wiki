@@ -20,4 +20,6 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 
 > ## Practicals
 1. Create Login And Registration Screens as per below screen Design.
- [Login Screen](/Images/Login.png)
+
+![Login Screen](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/Login.png)
+![Registration Screen](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/Register.png)
