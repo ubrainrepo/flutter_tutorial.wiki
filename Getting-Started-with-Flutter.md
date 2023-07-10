@@ -7,8 +7,9 @@ Click on below links to get flutter installation doc according to your operating
 
 > ## Flutter Basics
 
+you can learn about Flutter basic widget from [here](https://www.javatpoint.com/flutter-scaffold)
+
 * What is Widget
 * Types of Widget
 * Widget Lifecycle
 * Learn About All Widgets
-   - you can learn about Flutter basic widget from [here](https://www.javatpoint.com/flutter-scaffold)
