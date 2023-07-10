@@ -36,8 +36,10 @@ You can run dart program here: https://dartpad.dev/
 
 > ### Functions
 * Normal Function with all types
-    1. Without Arguments Without Return Type
-    2. With Arguments Without Return Type
+   1. Without Arguments Without Return Type
+   2. With Arguments Without Return Type
+   3. Without Arguments With Return Type
+   4. With Arguments With Return Type
 * Optional Parameter Function
 * Named Parameter Function
 * Anonymous Function
