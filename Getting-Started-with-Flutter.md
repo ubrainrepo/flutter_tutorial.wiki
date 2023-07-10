@@ -1,9 +1,16 @@
-Dart:
-Learn Basic Dart Fundamentals from here:
+### 1) Learn Basic Dart fundamentals 
+
+Learn Basic Dart Fundamentals from here
+(Note: please dont skip nay points from this documents)
+
 https://www.darttutorial.org/
 You can run dart program here https://dartpad.dev/
 
-Flutter Basic:
-Learn about Widget Lifecycle.
-Learn Basic Flutter Fundamentals from here:
-https://www.javatpoint.com/flutter
+**Points that need to cover [Note each program practice you have to write and save in to your folder we will review each program from your practice]**
+* Variables and contacts with various example practice 
+* Check all datatypes 
+* If else, Switch case, For loops etc with example and practice
+* Functions and its all types (With argument no returns, with argument with return, without argument no return, without argument without returns, optional parameter, named parameters, anonymous function, arrow function ) 
+* Classes and object understanding, Inheritance, Method overloading-overriding, object creation, interface etc (all concept of OOP) 
+* Library and packages * 
+
