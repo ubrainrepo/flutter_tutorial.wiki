@@ -1,4 +1,4 @@
-> ### 1) Learn Basic of Dart fundamentals
+> ### Learn Basic of Dart fundamentals
 
 Learn Basic Dart Fundamentals from Here: https://www.darttutorial.org/
 
