@@ -1,4 +1,7 @@
-Dart:
-Learn Basic Dart Fundamentals from here:
-https://www.darttutorial.org/
-You can run dart program here https://dartpad.dev/
+### Getting Started with Flutter 
+
+1) Installation and setup related points.
+
+2) Hello word programm to test setup.
+
+
