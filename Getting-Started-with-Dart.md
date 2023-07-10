@@ -45,13 +45,41 @@ You can run dart program here: https://dartpad.dev/
 * Anonymous Function
 * Arrow Function
 
+> ###  Object Oriented Programming Concepts
+* Class
+* Object
+* Inheritance
+* Access Modifier(Private, Public)
+* Construction
+* Static, Super, this Keyword
+* Method Overloading & Overriding
+* Abstract class
+* Getters & Setters
 
+> ### Exception Handling
+* try-catch
+* through clause
+* finally clause
+* on clause
 
+> ### Null Safety
+* Null Aware Operators
 
+> ### Collections
+* List
+* Set
+* Map
 
-* Classes and object understanding, Inheritance, Method overloading-overriding, object creation, interface etc (all concept of OOP).
-* Exception Handling using try-catch, try-catch-finally, through clause, on clause.
-* Library and packages.
+> ### Advanced Dart Topics
+* Extension method
+* Mixin (Interface)
+* Generics
+* Enums
+* Factory Constructor
+
+> ### Libraries & Packages
+* Libraries
+*packages
 
 ***
 
