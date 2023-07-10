@@ -1,7 +1,7 @@
-### 1) Learn Basic Dart fundamentals 
+### Learn Basic Dart Fundamentals from Here
+**NOTE: please don't skip any points from this documents.
 
-Learn Basic Dart Fundamentals from here
-(Note: please dont skip nay points from this documents)
+## 1) Learn Basic Dart fundamentals 
 
 https://www.darttutorial.org/
 You can run dart program here: https://dartpad.dev/
