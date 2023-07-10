@@ -19,3 +19,5 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 ***
 
 > ## Practicals
+1. Create Login And Registration Screens as per below screen Design.
+ 
