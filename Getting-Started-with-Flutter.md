@@ -15,3 +15,7 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 * Widget Lifecycle
 * Widget Hierarchy
 * Learn About All Widgets
+
+***
+
+> ## Practicals
