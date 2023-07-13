@@ -40,7 +40,7 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 ![List Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/ListInDialog.png)
 
 ### 4. Create the onboarding screen using PageView as shown below.
-![onBoarding](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/onBoarding.png)
+![onBoarding](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/onBoardingScreen.png)
 
 ### 5. Create registration form with below field with recommended validation.
 * First Name (validation Check: empty check validation).
