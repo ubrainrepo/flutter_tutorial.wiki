@@ -42,15 +42,30 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 ### 4. Create the onboarding screen using PageView as shown below.
 ![onBoarding](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/onBoarding.png)
 
-### 5. Create Login And Registration Screens using form widget with all types of validation as per below screen design.
+### 5. Create registration form with below field with recommended validation.
+* First Name (validation Check: empty check validation).
+* Last Name (validation Check: empty check validation).
+* Email Address (validation Check: empty and email validation).
+* Mobile Number with Country code picker (validation Check: empty check validation).
+* Birth Date (Take Date Picker).
+* Birth Time (Take Time Picker).
+* Gender (Take Radio Button).
+* Hobbies (Take CheckBox).
+* Address (Multiline TextField).
+* City (Select city From Drop Down).
+* Rating (Take RatingBar)
+* Save Button
+
+
+### 6. Create Login And Registration Screens using form widget with all types of validation as per below screen design.
 ![Login Screen](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/Login.png)
 ![Registration Screen](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/Register.png)
 
-### 6. Design the screen as shown below using Material 3 Bottom Navigation Bar.
+### 7. Design the screen as shown below using Material 3 Bottom Navigation Bar.
 ![BottomNavBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/bottomNavBar.png)
 
-### 7. Design the screen as shown below using Material 3 Navigation Drawer.
+### 8. Design the screen as shown below using Material 3 Navigation Drawer.
 ![NavDrawer](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/navDrawer.png)
 
-### 8. Design the screen as shown below using Material 3 Tab bar.
+### 9. Design the screen as shown below using Material 3 Tab bar.
 ![TabBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/tabbar.png)
