@@ -20,6 +20,9 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 
 > ## Practicals
 
+### 1. Create a screen as shown below. When the value of the colour slider changes, change the colour of the container according to the RGB colour scheme.
+![containerBgChanger](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/containerBgChanger.png)
+
 ### 1. Create Various types of Alert Dialog as per given below screenshots.
 ![Single Button Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/singleButtonDialog.png)
 ![Double Button Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/DoubleButtonDialog.png)
