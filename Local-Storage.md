@@ -17,7 +17,7 @@
 
 **Create a project with screen as shown below and perform below listed actions.**
 * **_"+" button Action:_** Open Add Person Screen.
-* **_Save Button Action:_** Save textfield data into shared preference with various data type.
+* **_Save Button Action:_** Save textfield data into shared preference with various data type and navigate to previous screen and display saved data.
    - Name should be store in String DataType
    - Age should be store in Integer DataType
    - Weight should be store in Double DataType
