@@ -26,7 +26,6 @@
 * **_Remove particular field Button Action:_** Remove single value from shared preferences as per clicked button label.
 * **_Remove All Button Action:_** Clear whole shared preferences.
 
-
 ![Shared Preferences Design](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/sharedPreferences.png)
 
 ***
