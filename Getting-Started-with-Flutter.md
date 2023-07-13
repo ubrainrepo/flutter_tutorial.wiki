@@ -47,8 +47,8 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 * Last Name (validation Check: empty check validation).
 * Email Address (validation Check: empty and email validation).
 * Mobile Number with Country code picker (validation Check: empty check validation).
-* Birth Date (Take Date Picker).
-* Birth Time (Take Time Picker).
+* Birth Date (Take Date Picker, Format: 03 August 2001).
+* Birth Time (Take Time Picker, Format: 12 hour).
 * Gender (Take Radio Button).
 * Hobbies (Take CheckBox).
 * Address (Multiline TextField).
