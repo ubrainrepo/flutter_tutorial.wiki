@@ -62,7 +62,7 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 ![Registration Screen](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/Register.png)
 
 ### 7. Design the screen as shown below using Material 3 Bottom Navigation Bar.
-![BottomNavBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/bottomNavBar.png)
+![BottomNavBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/bottomNavigationBar.png)
 
 ### 8. Design the screen as shown below using Material 3 Navigation Drawer.
 ![NavDrawer](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/navDrawer.png)
