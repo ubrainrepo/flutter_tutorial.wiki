@@ -13,8 +13,21 @@
 **You can learn about shared preferences from [here.](https://www.scaler.com/topics/shared-preferences-flutter/)**
 
 ### Practical
+[NOTE: Store All Data in Shared Preferences].
+
+**Create a project with screen as shown below and perform below listed actions.**
+* **_"+" button Action:_** Open Add Person Screen.
+* **_Save Button Action:_** Save textfield data into shared preference with various data type.
+   - Name should be store in String DataType
+   - Age should be store in Integer DataType
+   - Weight should be store in Double DataType
+   - isForeigner should be store in Boolean DataType
+* **_Cancel Button Action:_** Simply navigate previous screen
+* **_Remove particular field Button Action:_** Remove single value from shared preferences as per clicked button label.
+* **_Remove All Button Action:_** Clear whole shared preferences.
 
 
+![Shared Preferences Design](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/sharedPreferences.png)
 
 ***
 
