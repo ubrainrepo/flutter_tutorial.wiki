@@ -60,11 +60,32 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 ### 6. Create Login And Registration Screens using form widget with all types of validation as per below screen design.
 ![Form Screens](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/form.png)
 
-### 7. Design the screen as shown below using Material 3 Bottom Navigation Bar.
+### 7. Design the screen as shown below and perform below listed actions.
+* **_View Action:_** Display car details in dialog popup as per second screen.
+* **_Delete Button Action:_** Remove item from the list.
+
+![List View](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/listview.png)
+
+### 8. Design the screen as shown below using Expansion Tile.
+
+![Expandable List View](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/expandable_listview.png)
+
+### 9. Design the screen as shown below and perform below listed actions.
+* **_More Button Action:_** Display popup menu with view and delete options.
+* **_View Action:_** Display car details in dialog popup as per second screen.
+* **_Delete Button Action:_** Remove item from the list.
+
+![Grid View](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/gridview.png)
+
+### 10. Design the screen as shown below.
+
+![Staggered Grid View](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/staggered_gridview.png)
+
+### 11. Design the screen as shown below using Material 3 Bottom Navigation Bar.
 ![BottomNavBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/bottom_nav_bar.png)
 
-### 8. Design the screen as shown below using Material 3 Navigation Drawer.
+### 12. Design the screen as shown below using Material 3 Navigation Drawer.
 ![NavDrawer](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/nav_drawer.png)
 
-### 9. Design the screen as shown below using Material 3 Tab bar.
+### 13. Design the screen as shown below using Material 3 Tab bar.
 ![TabBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/tab_bar.png)
