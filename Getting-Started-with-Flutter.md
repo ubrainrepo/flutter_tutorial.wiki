@@ -24,14 +24,14 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 * Colour value should be 0 to 255.
 * alpha value should be 0.0 to 1.0.
 
-![containerBgChanger](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/containerBgChanger.png)
+![containerBgChanger](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/color_change.png)
 
 ### 2. Create a screen as shown below and perform operation as per button title.
 * Size Button = Set container width and hight as per size button label.
 * Radius Button = Set Container Radius as per Radius button label.
 * Border Button = Set Container Border as per Border button label.
 
-![containerSizeRadBorderChange](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/containerSizeRadBorderChange.png)
+![containerSizeRadBorderChange](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/dynamic_configuration.png)
 
 ### 3. Create Various types of Alert Dialog as per given below screenshots.
 ![Single Button Dialog](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/singleButtonDialog.png)
@@ -61,10 +61,10 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 ![Form Screens](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/form.png)
 
 ### 7. Design the screen as shown below using Material 3 Bottom Navigation Bar.
-![BottomNavBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/bottomNavigationBar.png)
+![BottomNavBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/bottom_nav_bar.png)
 
 ### 8. Design the screen as shown below using Material 3 Navigation Drawer.
-![NavDrawer](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/navDrawer.png)
+![NavDrawer](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/nav_drawer.png)
 
 ### 9. Design the screen as shown below using Material 3 Tab bar.
-![TabBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/tabbar.png)
+![TabBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/tab_bar.png)
