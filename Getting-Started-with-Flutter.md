@@ -58,8 +58,7 @@ you can learn about Flutter basic widget from [here](https://www.javatpoint.com/
 
 
 ### 6. Create Login And Registration Screens using form widget with all types of validation as per below screen design.
-![Login Screen](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/Login.png)
-![Registration Screen](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/Register.png)
+![Form Screens](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/form.png)
 
 ### 7. Design the screen as shown below using Material 3 Bottom Navigation Bar.
 ![BottomNavBar](https://github.com/ubrainrepo/flutter_tutorial/blob/main/Images/bottomNavigationBar.png)
